@@ -8,3 +8,5 @@ Static documentation/site repository for `necrometer-dev`.
 - Never commit secrets, tokens, or personal credentials.
 
 See `README.md` for site layout and publishing details.
+
+- Git: Commit & push to https://git.donkey-augmented.ts.net/ (SSH :2222); weekly Tue 06:00 HST sync mirrors to GitHub.
