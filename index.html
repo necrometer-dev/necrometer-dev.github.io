@@ -1,421 +1,289 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>necrometer.dev — Self-Hosted Container API Platform</title>
-  <meta name="description" content="Permissively licensed (Apache-2.0 / MIT) financial knowledge, quant research, and BYOK stock-trading container APIs for AI agents on private cloud infrastructure.">
-  <meta property="og:title" content="necrometer.dev — Self-Hosted Container API Platform">
-  <meta property="og:description" content="Knowledge &amp; trading containers, powered by one API. Apache-2.0 / MIT endpoints for SEC EDGAR, Graphiti, Qdrant, OpenBB, QuestDB, LEAN, Qlib, Alpaca MCP, and Hummingbot.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://necrometer.dev/">
-  <meta name="theme-color" content="#0d0d12">
-  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
-  <script>
-    try {
-      const saved = localStorage.getItem("ncm-theme-v2");
-      if (saved === "dark" || saved === "light") document.documentElement.dataset.theme = saved;
-    } catch {}
-  </script>
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script src="app.js?v=5" defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NECROMETER.DEV — Knowledge &amp; Trading Container APIs</title>
+  <meta name="description" content="Permissively licensed (Apache-2.0 / MIT) financial knowledge, quant research, and BYOK stock-trading container APIs for AI agents on private cloud infrastructure." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://necrometer.dev/" />
+  <meta property="og:site_name" content="necrometer.dev" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://necrometer.dev/" />
+  <meta property="og:title" content="NECROMETER.DEV — Knowledge &amp; Trading Container APIs" />
+  <meta property="og:description" content="Apache-2.0 / MIT endpoints for SEC EDGAR, Graphiti, Qdrant, OpenBB, QuestDB, LEAN, Qlib, Alpaca MCP, and Hummingbot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Familjen+Grotesk:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=6" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+  <script src="app.js?v=6" defer></script>
 </head>
-<body>
-  <header class="navbar">
-    <div class="navbar-inner">
-      <div class="navbar-left">
-        <a class="brand" href="#" aria-label="necrometer.dev home">
-          <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
-            <defs>
-              <linearGradient id="nav-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#1e1430"/>
-                <stop offset="55%" stop-color="#12121a"/>
-                <stop offset="100%" stop-color="#0f2114"/>
-              </linearGradient>
-              <linearGradient id="nav-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#b37feb"/>
-                <stop offset="60%" stop-color="#9254de"/>
-                <stop offset="100%" stop-color="#73d13d"/>
-              </linearGradient>
-            </defs>
-            <rect width="32" height="32" rx="8" fill="url(#nav-bg)"/>
-            <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#9254de" stroke-opacity="0.55" stroke-width="1.5"/>
-            <path d="M6.5 17.5h4l2.8-7.5 3.8 11.5 2.7-6.5h5.7" fill="none" stroke="url(#nav-pulse)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <span class="brand-name">necrometer.dev</span>
-        </a>
-        <span class="ant-tag ant-tag-purple brand-badge">Private Beta</span>
-      </div>
-
-      <nav class="navbar-right" aria-label="Primary">
-        <a class="nav-link" href="#containers">Containers</a>
-        <a class="nav-link" href="#api-preview">API</a>
-        <a class="nav-link nav-link-primary" href="#request-key">Request Key</a>
-        <a class="nav-link" href="https://github.com/necrometer-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle light/dark theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-        </button>
+<body class="agency">
+  <main class="page">
+    <header class="agency-nav">
+      <a class="agency-wordmark" href="/">NECROMETER.DEV</a>
+      <nav class="agency-links" aria-label="Primary Navigation">
+        <a href="#containers">Containers</a>
+        <a href="#api-preview">API</a>
+        <a href="https://github.com/necrometer-dev" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://studio2201.com" target="_blank" rel="noopener">Studio 2201</a>
+        <a class="nav-cta" href="#request-key">Request Key</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-mesh" aria-hidden="true">
-        <span class="orb orb-blue"></span>
-        <span class="orb orb-cyan"></span>
-        <span class="orb orb-purple"></span>
-        <span class="hero-grid"></span>
-      </div>
-
-      <div class="container hero-inner">
-        <div class="hero-pill">
-          <span class="dot dot-green dot-pulse" aria-hidden="true"></span>
-          <span>Private Beta</span>
-          <span class="hero-pill-sep" aria-hidden="true">·</span>
-          <span>Apache-2.0 &amp; MIT Container APIs</span>
-        </div>
-
-        <h1 id="hero-title">
-          Knowledge &amp; trading containers,<br>
-          <span class="hero-accent">powered by one API.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          An API trading platform running permissively licensed financial knowledge, quant research, and BYOK execution containers for AI agents on private cloud infrastructure.
-        </p>
-
-        <div class="hero-actions">
-          <a id="hero-request-cta" class="ant-btn ant-btn-primary ant-btn-lg" href="#request-key">Request API Key</a>
-          <a class="ant-btn ant-btn-default ant-btn-lg" href="#api-preview">Explore API</a>
-        </div>
-
-        <div class="status-chips" aria-label="Featured hosted containers">
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-green" aria-hidden="true"></span>SEC EDGAR</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-purple" aria-hidden="true"></span>Graphiti</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-blue" aria-hidden="true"></span>OpenBB</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-cyan" aria-hidden="true"></span>QuestDB</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-purple" aria-hidden="true"></span>LEAN &amp; Qlib</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-green" aria-hidden="true"></span>Alpaca &amp; Hummingbot</span>
-        </div>
+    <section class="hero-minimal" aria-labelledby="hero-title">
+      <p class="eyebrow">NECROMETER.DEV · PRIVATE BETA · APACHE-2.0 &amp; MIT</p>
+      <h1 id="hero-title">Knowledge &amp; Trading <em>Containers</em>.</h1>
+      <p class="lede">
+        An API trading platform running permissively licensed financial knowledge, quant research, and BYOK execution containers for AI agents on private cloud infrastructure.
+      </p>
+      <div class="cta">
+        <a id="hero-request-cta" class="btn primary" href="#request-key">Request API Key ↓</a>
+        <a class="btn ghost" href="#api-preview">API Preview ↓</a>
+        <a class="btn ghost" href="https://github.com/necrometer-dev" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </section>
 
-    <section id="containers" class="section" aria-labelledby="containers-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="containers-title">Hosted containers</h2>
-          <p class="section-subtitle">
-            100% Apache-2.0 and MIT financial knowledge, market analytics, quant research, and BYOK execution containers behind scoped bearer keys.
-          </p>
-        </div>
-
-        <div class="catalog-grid">
-          <article class="ant-card catalog-card">
-            <div class="catalog-top">
-              <div class="icon-tile tile-green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <polyline points="14 2 14 8 20 8"/>
-                  <line x1="8" y1="13" x2="16" y2="13"/>
-                  <line x1="8" y1="17" x2="14" y2="17"/>
-                </svg>
-              </div>
-              <div class="catalog-badges">
-                <span class="ant-tag ant-tag-green mono">/v1/edgar</span>
-                <span class="ant-tag license-tag mono">MIT</span>
-              </div>
+    <section id="containers" aria-labelledby="containers-title">
+      <p class="eyebrow">PERMISSIVELY LICENSED STACK</p>
+      <h2 id="containers-title">Hosted Containers</h2>
+      <div class="grid-2">
+        <a class="work-card" href="#api-preview" data-jump-service="edgar">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/edgar</span>
+              <span class="domain-pill">MIT</span>
             </div>
             <h3>SEC EDGAR + Docling</h3>
             <p>Public-domain 10-K, 10-Q, 8-K, Form 4 insider trades, 13F holdings, and XBRL financials parsed into agent-ready JSON and Markdown.</p>
-          </article>
+          </div>
+          <span class="more">Public-domain filings · View curl ↓</span>
+        </a>
 
-          <article class="ant-card catalog-card">
-            <div class="catalog-top">
-              <div class="icon-tile tile-purple" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="18" cy="5" r="3"/>
-                  <circle cx="6" cy="12" r="3"/>
-                  <circle cx="18" cy="19" r="3"/>
-                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
-                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
-                </svg>
-              </div>
-              <div class="catalog-badges">
-                <span class="ant-tag ant-tag-purple mono">/v1/knowledge</span>
-                <span class="ant-tag license-tag mono">Apache-2.0</span>
-              </div>
+        <a class="work-card" href="#api-preview" data-jump-service="knowledge">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/knowledge</span>
+              <span class="domain-pill">Apache-2.0</span>
             </div>
             <h3>Graphiti + Qdrant</h3>
             <p>Temporal knowledge graph and multi-tenant vector search tracking earnings revisions, guidance shifts, and macro events over time.</p>
-          </article>
+          </div>
+          <span class="more">Temporal agent memory · View curl ↓</span>
+        </a>
 
-          <article class="ant-card catalog-card">
-            <div class="catalog-top">
-              <div class="icon-tile tile-blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="18" y1="20" x2="18" y2="10"/>
-                  <line x1="12" y1="20" x2="12" y2="4"/>
-                  <line x1="6" y1="20" x2="6" y2="14"/>
-                </svg>
-              </div>
-              <div class="catalog-badges">
-                <span class="ant-tag ant-tag-blue mono">/v1/openbb</span>
-                <span class="ant-tag license-tag mono">Apache-2.0</span>
-              </div>
+        <a class="work-card" href="#api-preview" data-jump-service="openbb">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/openbb</span>
+              <span class="domain-pill">Apache-2.0</span>
             </div>
             <h3>OpenBB</h3>
             <p>Unified equity research, fundamentals, and market analytics endpoints for AI agents and quant pipelines.</p>
-          </article>
+          </div>
+          <span class="more">Equities &amp; fundamentals · View curl ↓</span>
+        </a>
 
-          <article class="ant-card catalog-card">
-            <div class="catalog-top">
-              <div class="icon-tile tile-cyan" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
-                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                </svg>
-              </div>
-              <div class="catalog-badges">
-                <span class="ant-tag ant-tag-cyan mono">/v1/timeseries</span>
-                <span class="ant-tag license-tag mono">Apache-2.0</span>
-              </div>
+        <article class="work-card">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/timeseries</span>
+              <span class="domain-pill">Apache-2.0</span>
             </div>
             <h3>QuestDB</h3>
             <p>High-speed time-series SQL engine built for OHLCV bars, tick storage, and fast rolling technical queries.</p>
-          </article>
+          </div>
+          <span class="more">OHLCV &amp; tick SQL</span>
+        </article>
 
-          <article class="ant-card catalog-card">
-            <div class="catalog-top">
-              <div class="icon-tile tile-purple" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="4" y="4" width="16" height="16" rx="2"/>
-                  <rect x="9" y="9" width="6" height="6"/>
-                  <line x1="9" y1="1" x2="9" y2="4"/>
-                  <line x1="15" y1="1" x2="15" y2="4"/>
-                  <line x1="9" y1="20" x2="9" y2="23"/>
-                  <line x1="15" y1="20" x2="15" y2="23"/>
-                </svg>
-              </div>
-              <div class="catalog-badges">
-                <span class="ant-tag ant-tag-purple mono">/v1/quant</span>
-                <span class="ant-tag license-tag mono">Apache-2.0 · MIT</span>
-              </div>
+        <article class="work-card">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/quant</span>
+              <span class="domain-pill">Apache-2.0 · MIT</span>
             </div>
             <h3>LEAN &amp; Qlib</h3>
             <p>Institutional-grade equities backtesting, alpha factor research, and ML portfolio simulation containers.</p>
-          </article>
+          </div>
+          <span class="more">Backtesting &amp; alpha</span>
+        </article>
 
-          <article class="ant-card catalog-card">
-            <div class="catalog-top">
-              <div class="icon-tile tile-green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-                  <polyline points="16 7 22 7 22 13"/>
-                </svg>
-              </div>
-              <div class="catalog-badges">
-                <span class="ant-tag ant-tag-green mono">/v1/trade</span>
-                <span class="ant-tag license-tag mono">MIT · Apache-2.0</span>
-              </div>
+        <a class="work-card" href="#api-preview" data-jump-service="trade">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/trade</span>
+              <span class="domain-pill">MIT · Apache-2.0</span>
             </div>
             <h3>Alpaca MCP &amp; Hummingbot</h3>
             <p>BYOK (Bring Your Own Key) stock, options, and exchange execution — your broker keys, our private cloud runtime.</p>
-          </article>
-        </div>
+          </div>
+          <span class="more">BYOK broker execution · View curl ↓</span>
+        </a>
       </div>
     </section>
 
-    <section id="api-preview" class="section section-tinted" aria-labelledby="api-preview-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="api-preview-title">Unified API preview</h2>
-          <p class="section-subtitle">
-            One bearer token routes across every container you have permission to access, with predictable REST paths and per-key quotas.
-          </p>
+    <section id="api-preview" aria-labelledby="api-preview-title">
+      <p class="eyebrow">UNIFIED GATEWAY</p>
+      <h2 id="api-preview-title">API Preview</h2>
+
+      <div class="tab-bar" role="tablist" aria-label="Container API examples">
+        <button class="tab-btn is-active" role="tab" type="button" aria-selected="true" data-service="edgar">SEC EDGAR</button>
+        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="knowledge">Knowledge Graph</button>
+        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="openbb">OpenBB</button>
+        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="trade">BYOK Trade</button>
+      </div>
+
+      <div class="code-panel">
+        <div class="code-head">
+          <div class="code-endpoint">
+            <span class="method-badge is-get" id="preview-method">GET</span>
+            <span class="code-route" id="preview-route">/v1/edgar/filings?ticker=NVDA&amp;form=10-K&amp;limit=3</span>
+          </div>
+          <button id="copy-curl-btn" class="mini-btn" type="button" data-copy-target="curl-snippet">Copy</button>
         </div>
-
-        <div class="ant-card preview-card">
-          <div class="tabs-bar" role="tablist" aria-label="Container API examples">
-            <button class="ant-tab is-active" role="tab" type="button" aria-selected="true" data-service="edgar">SEC EDGAR</button>
-            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="knowledge">Knowledge Graph</button>
-            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="openbb">OpenBB</button>
-            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="trade">BYOK Trade</button>
-          </div>
-
-          <div class="preview-meta">
-            <div class="preview-endpoint">
-              <span class="ant-tag ant-tag-green mono" id="preview-method">GET</span>
-              <span class="mono preview-route" id="preview-route">/v1/edgar/filings?ticker=NVDA&amp;form=10-K&amp;limit=3</span>
-            </div>
-            <button id="copy-curl-btn" class="ant-btn ant-btn-default ant-btn-sm" type="button" data-copy-target="curl-snippet">Copy</button>
-          </div>
-
-          <pre class="code-box"><code id="curl-snippet">curl "https://api.necrometer.dev/v1/edgar/filings?ticker=NVDA&amp;form=10-K&amp;limit=3" \
+        <div class="code-box">
+          <pre><code id="curl-snippet">curl "https://api.necrometer.dev/v1/edgar/filings?ticker=NVDA&amp;form=10-K&amp;limit=3" \
   -H "Authorization: Bearer ncm_live_..."</code></pre>
         </div>
-
-        <ol class="ant-steps" aria-label="How private beta access works">
-          <li class="ant-step">
-            <span class="step-num is-active">1</span>
-            <div class="step-content">
-              <div class="step-title">Request access</div>
-              <div class="step-desc">Pick the containers you need and share your handle.</div>
-            </div>
-          </li>
-          <li class="ant-step">
-            <span class="step-num">2</span>
-            <div class="step-content">
-              <div class="step-title">Receive scoped key</div>
-              <div class="step-desc">Keys are issued in waves with per-service permissions.</div>
-            </div>
-          </li>
-          <li class="ant-step">
-            <span class="step-num">3</span>
-            <div class="step-content">
-              <div class="step-title">Call hosted containers</div>
-              <div class="step-desc">Use one endpoint prefix across all granted apps.</div>
-            </div>
-          </li>
-        </ol>
       </div>
+
+      <ul class="index-list" aria-label="Private beta onboarding flow">
+        <li>
+          <div class="index-main">
+            <span class="index-name">01 · Request</span>
+            <span class="index-desc">Pick the containers your agent needs and submit your email or GitHub handle.</span>
+          </div>
+          <div class="index-links">
+            <a href="#request-key">Request Key ↓</a>
+          </div>
+        </li>
+        <li>
+          <div class="index-main">
+            <span class="index-name">02 · Scoped Key</span>
+            <span class="index-desc">Private beta keys are issued in waves with per-container permissions and rate limits.</span>
+          </div>
+          <div class="index-links">
+            <span class="index-tag">Wave Access</span>
+          </div>
+        </li>
+        <li>
+          <div class="index-main">
+            <span class="index-name">03 · Route</span>
+            <span class="index-desc">Call every granted container under <code>api.necrometer.dev/v1/*</code> with one bearer key and BYOK broker headers for execution.</span>
+          </div>
+          <div class="index-links">
+            <span class="index-tag">BYOK Ready</span>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <section id="request-key" class="section" aria-labelledby="request-key-title">
-      <div class="container">
-        <div class="ant-card form-card">
-          <div class="form-card-head">
-            <h2 id="request-key-title">Request Private Beta Access</h2>
-            <p>Scoped bearer keys are issued in waves while the automated key gateway rolls out.</p>
-          </div>
+    <section id="request-key" aria-labelledby="request-key-title">
+      <p class="eyebrow">PRIVATE BETA ACCESS</p>
+      <h2 id="request-key-title">Request API Key</h2>
 
-          <div class="form-card-body">
-            <form id="access-form" novalidate>
-              <div class="ant-form-item">
-                <label class="ant-label" for="contact">
-                  <span class="required-mark" aria-hidden="true">*</span>
-                  Email or GitHub handle
-                </label>
-                <input
-                  id="contact"
-                  class="ant-input"
-                  name="contact"
-                  type="text"
-                  autocomplete="email"
-                  placeholder="you@domain.com or @github"
-                  required
-                >
-              </div>
-
-              <fieldset class="ant-form-item ant-fieldset">
-                <legend class="ant-label">
-                  <span class="required-mark" aria-hidden="true">*</span>
-                  Workloads
-                </legend>
-                <div class="pill-group">
-                  <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="knowledge" checked>
-                    <span class="pill-body">
-                      <span class="pill-title">Knowledge &amp; Filings</span>
-                      <span class="pill-meta">edgar · graphiti · qdrant</span>
-                    </span>
-                  </label>
-                  <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="markets" checked>
-                    <span class="pill-body">
-                      <span class="pill-title">Market &amp; Time-Series</span>
-                      <span class="pill-meta">openbb · questdb</span>
-                    </span>
-                  </label>
-                  <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="quant">
-                    <span class="pill-body">
-                      <span class="pill-title">Quant &amp; Backtesting</span>
-                      <span class="pill-meta">lean · qlib · fingpt</span>
-                    </span>
-                  </label>
-                  <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="execution">
-                    <span class="pill-body">
-                      <span class="pill-title">BYOK Execution</span>
-                      <span class="pill-meta">alpaca mcp · hummingbot</span>
-                    </span>
-                  </label>
-                </div>
-              </fieldset>
-
-              <div class="ant-form-item">
-                <label class="ant-label" for="note">
-                  Workload note <span class="optional">(optional)</span>
-                </label>
-                <input
-                  id="note"
-                  class="ant-input"
-                  name="note"
-                  type="text"
-                  maxlength="160"
-                  placeholder="Optional: intended workload or throughput"
-                >
-              </div>
-
-              <div id="form-error" class="ant-alert ant-alert-error" role="alert" hidden></div>
-
-              <button id="submit-btn" class="ant-btn ant-btn-primary ant-btn-lg btn-block" type="submit">Request API Key</button>
-            </form>
-
-            <div id="form-result" class="ant-alert ant-alert-success result-panel" role="status" aria-live="polite" hidden>
-              <div class="result-head">
-                <span class="result-title" id="result-title">Request prepared</span>
-                <button id="copy-request-btn" class="ant-btn ant-btn-default ant-btn-sm" type="button">Copy request</button>
-              </div>
-              <p id="result-message" class="result-message"></p>
-              <pre id="result-payload" class="code-box result-code"></pre>
-            </div>
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>Wave-Based Access</h3>
+          <p>
+            Every container in the catalog runs under permissive <strong>Apache-2.0</strong> or <strong>MIT</strong> licensing on private cloud infrastructure.
+          </p>
+          <p>
+            Shared knowledge endpoints rely on public-domain sources (SEC EDGAR filings, XBRL, macro releases). Paid market feeds and brokerage execution stay strictly <strong>BYOK (Bring Your Own Key)</strong> so your credentials and positions remain yours.
+          </p>
+          <div class="outcome-note">
+            <strong>Phase 1 static waitlist.</strong> Submitting the form prepares your structured JSON request locally without sending data to a third party while the automated key gateway rolls out.
           </div>
         </div>
+
+        <form id="access-form" class="inquiry-form" novalidate>
+          <div class="field">
+            <label for="contact">Email or GitHub Handle *</label>
+            <input
+              id="contact"
+              name="contact"
+              type="text"
+              autocomplete="email"
+              placeholder="you@domain.com or @github"
+              required
+            />
+          </div>
+
+          <fieldset class="field fieldset-reset">
+            <legend>Workloads *</legend>
+            <div class="workload-grid">
+              <label class="workload-option">
+                <input type="checkbox" name="workloads" value="knowledge" checked />
+                <span class="workload-body">
+                  <span class="workload-title">Knowledge &amp; Filings</span>
+                  <span class="workload-meta">edgar · graphiti · qdrant</span>
+                </span>
+              </label>
+              <label class="workload-option">
+                <input type="checkbox" name="workloads" value="markets" checked />
+                <span class="workload-body">
+                  <span class="workload-title">Market &amp; Time-Series</span>
+                  <span class="workload-meta">openbb · questdb</span>
+                </span>
+              </label>
+              <label class="workload-option">
+                <input type="checkbox" name="workloads" value="quant" />
+                <span class="workload-body">
+                  <span class="workload-title">Quant &amp; Backtesting</span>
+                  <span class="workload-meta">lean · qlib · fingpt</span>
+                </span>
+              </label>
+              <label class="workload-option">
+                <input type="checkbox" name="workloads" value="execution" />
+                <span class="workload-body">
+                  <span class="workload-title">BYOK Execution</span>
+                  <span class="workload-meta">alpaca mcp · hummingbot</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="note">Workload Note (Optional)</label>
+            <input
+              id="note"
+              name="note"
+              type="text"
+              maxlength="160"
+              placeholder="Intended agent workflow or throughput"
+            />
+          </div>
+
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+
+          <button id="submit-btn" class="btn primary" type="submit">Request API Key</button>
+
+          <div id="form-result" class="form-status" role="status" aria-live="polite" hidden>
+            <div class="status-head">
+              <span class="status-title" id="result-title">Request ready</span>
+              <button id="copy-request-btn" class="mini-btn" type="button">Copy JSON</button>
+            </div>
+            <p id="result-message" class="status-message"></p>
+            <pre id="result-payload" class="status-code"></pre>
+          </div>
+        </form>
       </div>
     </section>
+
+    <section class="follow-block" aria-label="Links">
+      <p class="follow-title">NECROMETER.DEV · STUDIO 2201</p>
+      <div class="follow-row">
+        <a href="https://github.com/necrometer-dev" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://studio2201.com" target="_blank" rel="noopener">Studio 2201 ↗</a>
+        <a href="https://github.com/necrometer-dev/necrometer-dev.github.io/blob/master/LICENSE" target="_blank" rel="noopener">MIT License ↗</a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>necrometer.dev · Private Beta · Apache-2.0 &amp; MIT Container APIs</p>
+      <p class="small">Private cloud infrastructure · BYOK brokerage execution</p>
+    </footer>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>Platform</h4>
-          <a href="#containers">Hosted containers</a>
-          <a href="#api-preview">API preview</a>
-          <a href="#request-key">Request API key</a>
-        </div>
-        <div class="footer-col">
-          <h4>Containers</h4>
-          <a href="#api-preview" data-jump-service="edgar">SEC EDGAR + Docling</a>
-          <a href="#api-preview" data-jump-service="knowledge">Graphiti + Qdrant</a>
-          <a href="#api-preview" data-jump-service="openbb">OpenBB</a>
-          <a href="#api-preview" data-jump-service="trade">Alpaca MCP &amp; Hummingbot</a>
-        </div>
-        <div class="footer-col">
-          <h4>Organization</h4>
-          <a href="https://github.com/necrometer-dev" target="_blank" rel="noopener noreferrer">GitHub Organization</a>
-          <a href="https://github.com/necrometer-dev/necrometer-dev.github.io" target="_blank" rel="noopener noreferrer">Site Repository</a>
-          <a href="https://github.com/necrometer-dev/necrometer-dev.github.io/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>necrometer.dev</span>
-        <span class="sep" aria-hidden="true">·</span>
-        <span>Private Beta</span>
-        <span class="sep" aria-hidden="true">·</span>
-        <span>MIT License</span>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>

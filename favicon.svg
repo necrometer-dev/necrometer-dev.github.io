@@ -1,17 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="necrometer.dev">
-  <defs>
-    <linearGradient id="ncm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e1430"/>
-      <stop offset="55%" stop-color="#12121a"/>
-      <stop offset="100%" stop-color="#0f2114"/>
-    </linearGradient>
-    <linearGradient id="ncm-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#b37feb"/>
-      <stop offset="60%" stop-color="#9254de"/>
-      <stop offset="100%" stop-color="#73d13d"/>
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="8" fill="url(#ncm-bg)"/>
-  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#9254de" stroke-opacity="0.55" stroke-width="1.5"/>
-  <path d="M6.5 17.5h4l2.8-7.5 3.8 11.5 2.7-6.5h5.7" fill="none" stroke="url(#ncm-pulse)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="NECROMETER.DEV">
+  <rect width="32" height="32" fill="#000000"/>
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+  <path d="M5.5 17.5h4.5l2.8-7.5 3.8 11.5 2.7-6.5h7.2" fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
 </svg>

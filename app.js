@@ -44,8 +44,7 @@ const API_EXAMPLES = {
 };
 
 (() => {
-  const themeToggle = document.getElementById("theme-toggle");
-  const tabs = Array.from(document.querySelectorAll(".ant-tab[data-service]"));
+  const tabs = Array.from(document.querySelectorAll(".tab-btn[data-service]"));
   const jumpLinks = Array.from(document.querySelectorAll("[data-jump-service]"));
   const previewMethod = document.getElementById("preview-method");
   const previewRoute = document.getElementById("preview-route");
@@ -66,35 +65,6 @@ const API_EXAMPLES = {
 
   let lastPayloadText = "";
 
-  // Theme toggle (Ant Design light/dark)
-  function applyTheme(theme) {
-    document.documentElement.dataset.theme = theme;
-    if (themeToggle) {
-      themeToggle.setAttribute(
-        "aria-label",
-        theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
-      );
-    }
-    try {
-      localStorage.setItem("ncm-theme-v2", theme);
-    } catch {
-      // ignore storage errors
-    }
-  }
-
-  if (themeToggle) {
-    const initial = document.documentElement.dataset.theme === "light" ? "light" : "dark";
-    themeToggle.setAttribute(
-      "aria-label",
-      initial === "dark" ? "Switch to light mode" : "Switch to dark mode"
-    );
-    themeToggle.addEventListener("click", () => {
-      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-      applyTheme(next);
-    });
-  }
-
-  // Ant underline tabs switcher
   function selectService(serviceKey) {
     const example = API_EXAMPLES[serviceKey];
     if (!example) return;
@@ -107,8 +77,8 @@ const API_EXAMPLES = {
 
     if (previewMethod) {
       previewMethod.textContent = example.method;
-      previewMethod.classList.toggle("ant-tag-green", example.method === "GET");
-      previewMethod.classList.toggle("ant-tag-purple", example.method !== "GET");
+      previewMethod.classList.toggle("is-get", example.method === "GET");
+      previewMethod.classList.toggle("is-post", example.method !== "GET");
     }
     if (previewRoute) previewRoute.textContent = example.route;
     if (curlSnippet) curlSnippet.textContent = example.curl;
@@ -230,7 +200,7 @@ const API_EXAMPLES = {
         showResult({
           title: "Request ready",
           message:
-            "Private beta keys are issued in waves while the automated key gateway rolls out. No data was sent externally — copy your request payload below.",
+            "Private beta keys are issued in waves while the automated key gateway rolls out. No data was sent externally — copy your JSON request below.",
           payload,
         });
         return;
