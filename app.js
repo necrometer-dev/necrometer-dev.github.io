@@ -3,7 +3,42 @@
 // Leave empty for Phase 1 static mode.
 const WAITLIST_ENDPOINT = "";
 
+const API_EXAMPLES = {
+  openbb: {
+    method: "GET",
+    route: "/v1/openbb/equity/quote?symbol=NVDA",
+    curl: `curl "https://api.necrometer.dev/v1/openbb/equity/quote?symbol=NVDA" \\
+  -H "Authorization: Bearer ncm_live_..."`,
+  },
+  hummingbot: {
+    method: "GET",
+    route: "/v1/hummingbot/bots/status",
+    curl: `curl "https://api.necrometer.dev/v1/hummingbot/bots/status" \\
+  -H "Authorization: Bearer ncm_live_..."`,
+  },
+  twenty: {
+    method: "GET",
+    route: "/v1/twenty/objects/companies?limit=10",
+    curl: `curl "https://api.necrometer.dev/v1/twenty/objects/companies?limit=10" \\
+  -H "Authorization: Bearer ncm_live_..."`,
+  },
+  airtrail: {
+    method: "GET",
+    route: "/v1/airtrail/flights?limit=5",
+    curl: `curl "https://api.necrometer.dev/v1/airtrail/flights?limit=5" \\
+  -H "Authorization: Bearer ncm_live_..."`,
+  },
+};
+
 (() => {
+  const themeToggle = document.getElementById("theme-toggle");
+  const tabs = Array.from(document.querySelectorAll(".ant-tab[data-service]"));
+  const jumpLinks = Array.from(document.querySelectorAll("[data-jump-service]"));
+  const previewMethod = document.getElementById("preview-method");
+  const previewRoute = document.getElementById("preview-route");
+  const curlSnippet = document.getElementById("curl-snippet");
+  const heroRequestCta = document.getElementById("hero-request-cta");
+
   const form = document.getElementById("access-form");
   const contactInput = document.getElementById("contact");
   const noteInput = document.getElementById("note");
@@ -17,6 +52,70 @@ const WAITLIST_ENDPOINT = "";
   const copyCurlBtn = document.getElementById("copy-curl-btn");
 
   let lastPayloadText = "";
+
+  // Theme toggle (Ant Design light/dark)
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    if (themeToggle) {
+      themeToggle.setAttribute(
+        "aria-label",
+        theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
+      );
+    }
+    try {
+      localStorage.setItem("ncm-theme", theme);
+    } catch {
+      // ignore storage errors
+    }
+  }
+
+  if (themeToggle) {
+    const initial = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+    themeToggle.setAttribute(
+      "aria-label",
+      initial === "dark" ? "Switch to light mode" : "Switch to dark mode"
+    );
+    themeToggle.addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(next);
+    });
+  }
+
+  // Ant underline tabs switcher
+  function selectService(serviceKey) {
+    const example = API_EXAMPLES[serviceKey];
+    if (!example) return;
+
+    tabs.forEach((tab) => {
+      const isMatch = tab.getAttribute("data-service") === serviceKey;
+      tab.classList.toggle("is-active", isMatch);
+      tab.setAttribute("aria-selected", String(isMatch));
+    });
+
+    if (previewMethod) previewMethod.textContent = example.method;
+    if (previewRoute) previewRoute.textContent = example.route;
+    if (curlSnippet) curlSnippet.textContent = example.curl;
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const serviceKey = tab.getAttribute("data-service");
+      if (serviceKey) selectService(serviceKey);
+    });
+  });
+
+  jumpLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const serviceKey = link.getAttribute("data-jump-service");
+      if (serviceKey) selectService(serviceKey);
+    });
+  });
+
+  if (heroRequestCta && contactInput) {
+    heroRequestCta.addEventListener("click", () => {
+      window.setTimeout(() => contactInput.focus({ preventScroll: true }), 350);
+    });
+  }
 
   function setError(message) {
     if (!message) {
