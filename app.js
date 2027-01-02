@@ -1,4 +1,4 @@
-// Phase 2 hook: set this URL to your homelab API gateway or Cloudflare Worker
+// Phase 2 hook: set this URL to your private cloud API gateway or Cloudflare Worker
 // to enable live POST submissions ({ contact, workloads, note, submitted_at }).
 // Leave empty for Phase 1 static mode.
 const WAITLIST_ENDPOINT = "";

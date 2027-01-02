@@ -5,7 +5,7 @@ Landing page for **necrometer.dev** — an API trading platform running permissi
 ## Architecture
 
 - **Phase 1 (current):** Zero-dependency static site hosted on GitHub Pages (`index.html`, `styles.css`, `app.js`, `favicon.svg`).
-- **Phase 2 (upcoming):** Automated key gateway & homelab container proxy. To enable live waitlist/key submissions, set `WAITLIST_ENDPOINT` in [`app.js`](app.js) to accept `POST` JSON requests with `{ contact, workloads, note, submitted_at }`.
+- **Phase 2 (upcoming):** Automated key gateway & private cloud container proxy. To enable live waitlist/key submissions, set `WAITLIST_ENDPOINT` in [`app.js`](app.js) to accept `POST` JSON requests with `{ contact, workloads, note, submitted_at }`.
 
 ## Files
 
