@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NECROMETER.DEV — Knowledge &amp; Trading Container APIs</title>
-  <meta name="description" content="Permissively licensed (Apache-2.0 / MIT) financial knowledge, quant research, and BYOK stock-trading container APIs for AI agents on private cloud infrastructure." />
+  <title>NECROMETER.DEV — High-Availability Agent Knowledge APIs</title>
+  <meta name="description" content="High-availability, stateless, Apache-2.0 / MIT financial knowledge and market intelligence APIs for AI agents running active-active across multi-node private cloud infrastructure." />
   <meta name="theme-color" content="#000000" />
   <link rel="canonical" href="https://necrometer.dev/" />
   <meta property="og:site_name" content="necrometer.dev" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://necrometer.dev/" />
-  <meta property="og:title" content="NECROMETER.DEV — Knowledge &amp; Trading Container APIs" />
-  <meta property="og:description" content="Apache-2.0 / MIT endpoints for SEC EDGAR, Graphiti, Qdrant, OpenBB, QuestDB, LEAN, Qlib, Alpaca MCP, and Hummingbot." />
+  <meta property="og:title" content="NECROMETER.DEV — High-Availability Agent Knowledge APIs" />
+  <meta property="og:description" content="Active-active HA stateless APIs for SEC EDGAR, OpenBB, US Macro (FRED/CFTC), STOCK Act disclosures, MarkItDown/Trafilatura, and Quant Signals/GDELT." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Familjen+Grotesk:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=6" />
-  <link rel="stylesheet" href="styles.css?v=6" />
-  <script src="app.js?v=6" defer></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+  <script src="app.js?v=7" defer></script>
 </head>
 <body class="agency">
   <main class="page">
@@ -33,10 +33,10 @@
     </header>
 
     <section class="hero-minimal" aria-labelledby="hero-title">
-      <p class="eyebrow">NECROMETER.DEV · PRIVATE BETA · APACHE-2.0 &amp; MIT</p>
-      <h1 id="hero-title">Knowledge &amp; Trading <em>Containers</em>.</h1>
+      <p class="eyebrow">NECROMETER.DEV · PRIVATE BETA · ACTIVE-ACTIVE HA · APACHE-2.0 &amp; MIT</p>
+      <h1 id="hero-title">High-Availability Agent <em>Knowledge APIs</em>.</h1>
       <p class="lede">
-        An API trading platform running permissively licensed financial knowledge, quant research, and BYOK execution containers for AI agents on private cloud infrastructure.
+        Stateless, permissively licensed financial and market intelligence containers running active-active across multi-node private cloud infrastructure. Feed clean, verified JSON and Markdown straight into your trading agents.
       </p>
       <div class="cta">
         <a id="hero-request-cta" class="btn primary" href="#request-key">Request API Key ↓</a>
@@ -46,8 +46,8 @@
     </section>
 
     <section id="containers" aria-labelledby="containers-title">
-      <p class="eyebrow">PERMISSIVELY LICENSED STACK</p>
-      <h2 id="containers-title">Hosted Containers</h2>
+      <p class="eyebrow">ACTIVE-ACTIVE HA · APACHE-2.0 &amp; MIT</p>
+      <h2 id="containers-title">Stateless Knowledge Containers</h2>
       <div class="grid-2">
         <a class="work-card" href="#api-preview" data-jump-service="edgar">
           <div>
@@ -55,83 +55,83 @@
               <span class="meta-label">/v1/edgar</span>
               <span class="domain-pill">MIT</span>
             </div>
-            <h3>SEC EDGAR + Docling</h3>
-            <p>Public-domain 10-K, 10-Q, 8-K, Form 4 insider trades, 13F holdings, and XBRL financials parsed into agent-ready JSON and Markdown.</p>
+            <h3>SEC EDGAR</h3>
+            <p>Public-domain 10-K, 10-Q, 8-K, Form 4 insider trades, 13F institutional holdings, and XBRL financials as agent-ready JSON and Markdown.</p>
           </div>
           <span class="more">Public-domain filings · View curl ↓</span>
         </a>
 
-        <a class="work-card" href="#api-preview" data-jump-service="knowledge">
-          <div>
-            <div class="work-top">
-              <span class="meta-label">/v1/knowledge</span>
-              <span class="domain-pill">Apache-2.0</span>
-            </div>
-            <h3>Graphiti + Qdrant</h3>
-            <p>Temporal knowledge graph and multi-tenant vector search tracking earnings revisions, guidance shifts, and macro events over time.</p>
-          </div>
-          <span class="more">Temporal agent memory · View curl ↓</span>
-        </a>
-
-        <a class="work-card" href="#api-preview" data-jump-service="openbb">
+        <article class="work-card">
           <div>
             <div class="work-top">
               <span class="meta-label">/v1/openbb</span>
               <span class="domain-pill">Apache-2.0</span>
             </div>
-            <h3>OpenBB</h3>
-            <p>Unified equity research, fundamentals, and market analytics endpoints for AI agents and quant pipelines.</p>
+            <h3>OpenBB API</h3>
+            <p>Stateless FastAPI equity fundamentals, macro, fixed-income, and BYOK market data endpoints with zero database state.</p>
           </div>
-          <span class="more">Equities &amp; fundamentals · View curl ↓</span>
+          <span class="more">Stateless FastAPI · Equities</span>
+        </article>
+
+        <a class="work-card" href="#api-preview" data-jump-service="macro">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/macro</span>
+              <span class="domain-pill">MIT</span>
+            </div>
+            <h3>US Macro &amp; Rates</h3>
+            <p>Federal Reserve FRED series, US Treasury yield curves, BLS releases, and CFTC Commitments of Traders in clean JSON.</p>
+          </div>
+          <span class="more">Public-domain macro · View curl ↓</span>
         </a>
 
-        <article class="work-card">
+        <a class="work-card" href="#api-preview" data-jump-service="congress">
           <div>
             <div class="work-top">
-              <span class="meta-label">/v1/timeseries</span>
-              <span class="domain-pill">Apache-2.0</span>
+              <span class="meta-label">/v1/congress</span>
+              <span class="domain-pill">MIT</span>
             </div>
-            <h3>QuestDB</h3>
-            <p>High-speed time-series SQL engine built for OHLCV bars, tick storage, and fast rolling technical queries.</p>
+            <h3>STOCK Act Disclosures</h3>
+            <p>Structured JSON parsed from official US House Clerk and Senate Periodic Transaction Reports.</p>
           </div>
-          <span class="more">OHLCV &amp; tick SQL</span>
-        </article>
+          <span class="more">Public-domain PTRs · View curl ↓</span>
+        </a>
 
-        <article class="work-card">
+        <a class="work-card" href="#api-preview" data-jump-service="reader">
           <div>
             <div class="work-top">
-              <span class="meta-label">/v1/quant</span>
-              <span class="domain-pill">Apache-2.0 · MIT</span>
-            </div>
-            <h3>LEAN &amp; Qlib</h3>
-            <p>Institutional-grade equities backtesting, alpha factor research, and ML portfolio simulation containers.</p>
-          </div>
-          <span class="more">Backtesting &amp; alpha</span>
-        </article>
-
-        <a class="work-card" href="#api-preview" data-jump-service="trade">
-          <div>
-            <div class="work-top">
-              <span class="meta-label">/v1/trade</span>
+              <span class="meta-label">/v1/reader</span>
               <span class="domain-pill">MIT · Apache-2.0</span>
             </div>
-            <h3>Alpaca MCP &amp; Hummingbot</h3>
-            <p>BYOK (Bring Your Own Key) stock, options, and exchange execution — your broker keys, our private cloud runtime.</p>
+            <h3>Doc &amp; Web Reader</h3>
+            <p>CPU-only MarkItDown + Trafilatura extraction turning earnings PDFs, XLSX exhibits, and IR pages into clean LLM Markdown.</p>
           </div>
-          <span class="more">BYOK broker execution · View curl ↓</span>
+          <span class="more">PDF &amp; URL to Markdown · View curl ↓</span>
         </a>
+
+        <article class="work-card">
+          <div>
+            <div class="work-top">
+              <span class="meta-label">/v1/signals</span>
+              <span class="domain-pill">MIT · Apache-2.0</span>
+            </div>
+            <h3>Quant Signals &amp; GDELT</h3>
+            <p>Stateless technical indicators (RSI, MACD, VWAP, Sharpe, VaR) via TA/QuantStats plus public-domain GDELT global news tone.</p>
+          </div>
+          <span class="more">Zero-hallucination math &amp; news</span>
+        </article>
       </div>
     </section>
 
     <section id="api-preview" aria-labelledby="api-preview-title">
-      <p class="eyebrow">UNIFIED GATEWAY</p>
+      <p class="eyebrow">MULTI-NODE HA GATEWAY</p>
       <h2 id="api-preview-title">API Preview</h2>
 
       <div class="tab-bar" role="tablist" aria-label="Container API examples">
         <button class="tab-btn is-active" role="tab" type="button" aria-selected="true" data-service="edgar">SEC EDGAR</button>
-        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="knowledge">Knowledge Graph</button>
-        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="openbb">OpenBB</button>
-        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="trade">BYOK Trade</button>
+        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="macro">US Macro</button>
+        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="congress">STOCK Act</button>
+        <button class="tab-btn" role="tab" type="button" aria-selected="false" data-service="reader">Doc Reader</button>
       </div>
 
       <div class="code-panel">
@@ -148,11 +148,20 @@
         </div>
       </div>
 
-      <ul class="index-list" aria-label="Private beta onboarding flow">
+      <ul class="index-list" aria-label="High-availability architecture overview">
         <li>
           <div class="index-main">
-            <span class="index-name">01 · Request</span>
-            <span class="index-desc">Pick the containers your agent needs and submit your email or GitHub handle.</span>
+            <span class="index-name">01 · Active-Active HA</span>
+            <span class="index-desc">Identical stateless containers replicated across multi-node private cloud edges with automatic failover and zero database split-brain.</span>
+          </div>
+          <div class="index-links">
+            <span class="index-tag">Multi-Node</span>
+          </div>
+        </li>
+        <li>
+          <div class="index-main">
+            <span class="index-name">02 · Scoped Keys</span>
+            <span class="index-desc">One bearer token (<code>ncm_live_*</code>) routed at the edge with per-container permissions and per-key rate limits.</span>
           </div>
           <div class="index-links">
             <a href="#request-key">Request Key ↓</a>
@@ -160,20 +169,11 @@
         </li>
         <li>
           <div class="index-main">
-            <span class="index-name">02 · Scoped Key</span>
-            <span class="index-desc">Private beta keys are issued in waves with per-container permissions and rate limits.</span>
+            <span class="index-name">03 · Clean Licensing</span>
+            <span class="index-desc">100% Apache-2.0 &amp; MIT containers backed by public-domain filings and macro feeds, plus optional BYOK broker/market headers.</span>
           </div>
           <div class="index-links">
-            <span class="index-tag">Wave Access</span>
-          </div>
-        </li>
-        <li>
-          <div class="index-main">
-            <span class="index-name">03 · Route</span>
-            <span class="index-desc">Call every granted container under <code>api.necrometer.dev/v1/*</code> with one bearer key and BYOK broker headers for execution.</span>
-          </div>
-          <div class="index-links">
-            <span class="index-tag">BYOK Ready</span>
+            <span class="index-tag">Apache-2.0 / MIT</span>
           </div>
         </li>
       </ul>
@@ -185,12 +185,12 @@
 
       <div class="contact-grid">
         <div class="contact-panel">
-          <h3>Wave-Based Access</h3>
+          <h3>Active-Active Private Cloud</h3>
           <p>
-            Every container in the catalog runs under permissive <strong>Apache-2.0</strong> or <strong>MIT</strong> licensing on private cloud infrastructure.
+            Every container runs stateless across multiple private cloud nodes — zero single point of failure, zero stateful database drift, and predictable sub-second failover.
           </p>
           <p>
-            Shared knowledge endpoints rely on public-domain sources (SEC EDGAR filings, XBRL, macro releases). Paid market feeds and brokerage execution stay strictly <strong>BYOK (Bring Your Own Key)</strong> so your credentials and positions remain yours.
+            All containers use permissive <strong>Apache-2.0</strong> or <strong>MIT</strong> licenses backed by public-domain filings and macro feeds. Paid market feeds and optional execution stay strictly <strong>BYOK (Bring Your Own Key)</strong>.
           </p>
           <div class="outcome-note">
             <strong>Phase 1 static waitlist.</strong> Submitting the form prepares your structured JSON request locally without sending data to a third party while the automated key gateway rolls out.
@@ -214,31 +214,31 @@
             <legend>Workloads *</legend>
             <div class="workload-grid">
               <label class="workload-option">
-                <input type="checkbox" name="workloads" value="knowledge" checked />
+                <input type="checkbox" name="workloads" value="filings" checked />
                 <span class="workload-body">
-                  <span class="workload-title">Knowledge &amp; Filings</span>
-                  <span class="workload-meta">edgar · graphiti · qdrant</span>
+                  <span class="workload-title">SEC &amp; Disclosures</span>
+                  <span class="workload-meta">edgar · stock act</span>
                 </span>
               </label>
               <label class="workload-option">
-                <input type="checkbox" name="workloads" value="markets" checked />
+                <input type="checkbox" name="workloads" value="macro" checked />
                 <span class="workload-body">
-                  <span class="workload-title">Market &amp; Time-Series</span>
-                  <span class="workload-meta">openbb · questdb</span>
+                  <span class="workload-title">Markets &amp; Macro</span>
+                  <span class="workload-meta">openbb · fred · cftc</span>
                 </span>
               </label>
               <label class="workload-option">
-                <input type="checkbox" name="workloads" value="quant" />
+                <input type="checkbox" name="workloads" value="reader" />
                 <span class="workload-body">
-                  <span class="workload-title">Quant &amp; Backtesting</span>
-                  <span class="workload-meta">lean · qlib · fingpt</span>
+                  <span class="workload-title">Doc &amp; Web Reader</span>
+                  <span class="workload-meta">markitdown · trafilatura</span>
                 </span>
               </label>
               <label class="workload-option">
-                <input type="checkbox" name="workloads" value="execution" />
+                <input type="checkbox" name="workloads" value="signals" />
                 <span class="workload-body">
-                  <span class="workload-title">BYOK Execution</span>
-                  <span class="workload-meta">alpaca mcp · hummingbot</span>
+                  <span class="workload-title">Quant &amp; News Pulse</span>
+                  <span class="workload-meta">ta · quantstats · gdelt</span>
                 </span>
               </label>
             </div>
@@ -281,8 +281,8 @@
     </section>
 
     <footer class="foot">
-      <p>necrometer.dev · Private Beta · Apache-2.0 &amp; MIT Container APIs</p>
-      <p class="small">Private cloud infrastructure · BYOK brokerage execution</p>
+      <p>necrometer.dev · Private Beta · Active-Active HA · Apache-2.0 &amp; MIT</p>
+      <p class="small">Multi-node private cloud infrastructure · Stateless agent knowledge APIs</p>
     </footer>
   </main>
 </body>

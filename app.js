@@ -10,35 +10,27 @@ const API_EXAMPLES = {
     curl: `curl "https://api.necrometer.dev/v1/edgar/filings?ticker=NVDA&form=10-K&limit=3" \\
   -H "Authorization: Bearer ncm_live_..."`,
   },
-  knowledge: {
-    method: "POST",
-    route: "/v1/knowledge/query",
-    curl: `curl -X POST "https://api.necrometer.dev/v1/knowledge/query" \\
-  -H "Authorization: Bearer ncm_live_..." \\
-  -H "Content-Type: application/json" \\
-  -d '{
-    "ticker": "NVDA",
-    "query": "Data center guidance changes over the last two quarters"
-  }'`,
-  },
-  openbb: {
+  macro: {
     method: "GET",
-    route: "/v1/openbb/equity/quote?symbol=NVDA",
-    curl: `curl "https://api.necrometer.dev/v1/openbb/equity/quote?symbol=NVDA" \\
+    route: "/v1/macro/series?id=DGS10&limit=30",
+    curl: `curl "https://api.necrometer.dev/v1/macro/series?id=DGS10&limit=30" \\
   -H "Authorization: Bearer ncm_live_..."`,
   },
-  trade: {
+  congress: {
+    method: "GET",
+    route: "/v1/congress/trades?ticker=NVDA&limit=10",
+    curl: `curl "https://api.necrometer.dev/v1/congress/trades?ticker=NVDA&limit=10" \\
+  -H "Authorization: Bearer ncm_live_..."`,
+  },
+  reader: {
     method: "POST",
-    route: "/v1/trade/orders",
-    curl: `curl -X POST "https://api.necrometer.dev/v1/trade/orders" \\
+    route: "/v1/reader/extract",
+    curl: `curl -X POST "https://api.necrometer.dev/v1/reader/extract" \\
   -H "Authorization: Bearer ncm_live_..." \\
-  -H "X-Broker-Key: alpaca_byok_..." \\
   -H "Content-Type: application/json" \\
   -d '{
-    "symbol": "NVDA",
-    "qty": 1,
-    "side": "buy",
-    "type": "limit"
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/...",
+    "format": "markdown"
   }'`,
   },
 };

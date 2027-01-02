@@ -1,6 +1,6 @@
 # necrometer.dev
 
-Landing page for **necrometer.dev** — an API trading platform running permissively licensed (**Apache-2.0 / MIT**) financial knowledge, quant research, and BYOK stock-trading container APIs for AI agents (**SEC EDGAR + Docling**, **Graphiti + Qdrant**, **OpenBB**, **QuestDB**, **LEAN & Qlib**, and **Alpaca MCP & Hummingbot**) in Private Beta.
+Landing page for **necrometer.dev** — active-active High-Availability (HA), stateless, permissively licensed (**Apache-2.0 / MIT**) financial knowledge and market intelligence APIs for AI agents (**SEC EDGAR**, **OpenBB API**, **US Macro & Rates**, **STOCK Act Disclosures**, **Doc & Web Reader**, and **Quant Signals & GDELT**) in Private Beta.
 
 ## Architecture
 
