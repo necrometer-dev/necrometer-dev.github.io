@@ -1,6 +1,6 @@
 # necrometer.dev
 
-Landing page for **necrometer.dev** — an API trading platform for self-hosted homelab compute and container workloads (Private Beta).
+Landing page for **necrometer.dev** — an API trading platform for self-hosted open-source homelab containers (`Hummingbot`, `OpenBB`, `Twenty`, `AirTrail`, and custom containers) in Private Beta.
 
 ## Architecture
 

@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>necrometer.dev — Private Beta</title>
-  <meta name="description" content="An API trading platform for self-hosted GPU and container workloads. Request scoped API keys for bare-metal inference, image generation, and custom containers.">
+  <meta name="description" content="An API trading platform for self-hosted open-source containers (Hummingbot, OpenBB, Twenty, AirTrail, and custom homelab containers). Request scoped API keys.">
   <meta property="og:title" content="necrometer.dev — Private Beta">
-  <meta property="og:description" content="Homelab compute, via API. Scoped keys for self-hosted LLM inference, image generation, and container endpoints.">
+  <meta property="og:description" content="Self-hosted containers, via API. Scoped keys for Hummingbot, OpenBB, Twenty, AirTrail, and custom homelab workloads.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://necrometer.dev/">
   <meta name="theme-color" content="#000000">
@@ -37,10 +37,10 @@
         <span class="status-dot" aria-hidden="true"></span>
         <span>PRIVATE BETA</span>
       </div>
-      <h1 id="hero-title">Homelab compute, via API.</h1>
+      <h1 id="hero-title">Self-hosted containers, via API.</h1>
       <p class="subtitle">
-        An API trading platform for self-hosted GPU and container workloads.
-        Sign up for scoped API keys to access bare-metal inference, image generation, and custom containers.
+        An API trading platform for open-source containers running on bare-metal homelab infrastructure.
+        Request a scoped API key for trading engines, market data, CRM, and self-hosted apps.
       </p>
 
       <div class="card access-card">
@@ -61,24 +61,31 @@
             <legend>Workloads</legend>
             <div class="pill-group">
               <label class="pill-option">
-                <input type="checkbox" name="workloads" value="inference" checked>
+                <input type="checkbox" name="workloads" value="trading" checked>
                 <span class="pill-body">
-                  <span class="pill-title">LLM Inference</span>
-                  <span class="pill-meta">ollama · OpenAI-compatible</span>
+                  <span class="pill-title">Trading &amp; Bots</span>
+                  <span class="pill-meta">hummingbot · execution</span>
                 </span>
               </label>
               <label class="pill-option">
-                <input type="checkbox" name="workloads" value="image-gen">
+                <input type="checkbox" name="workloads" value="markets" checked>
                 <span class="pill-body">
-                  <span class="pill-title">Image Gen</span>
-                  <span class="pill-meta">comfyui · GPU queues</span>
+                  <span class="pill-title">Market Data</span>
+                  <span class="pill-meta">openbb · analytics</span>
                 </span>
               </label>
               <label class="pill-option">
-                <input type="checkbox" name="workloads" value="containers">
+                <input type="checkbox" name="workloads" value="apps">
+                <span class="pill-body">
+                  <span class="pill-title">Self-Hosted Apps</span>
+                  <span class="pill-meta">twenty · airtrail</span>
+                </span>
+              </label>
+              <label class="pill-option">
+                <input type="checkbox" name="workloads" value="custom">
                 <span class="pill-body">
                   <span class="pill-title">Custom Containers</span>
-                  <span class="pill-meta">scoped endpoints</span>
+                  <span class="pill-meta">ai · bring your own</span>
                 </span>
               </label>
             </div>
@@ -113,35 +120,38 @@
 
     <section class="capabilities" aria-label="Platform capabilities">
       <article class="card cap-card">
-        <span class="cap-index">01 / INFERENCE</span>
-        <h2>Local LLM endpoints</h2>
-        <p>OpenAI-compatible chat and completion endpoints running on dedicated homelab GPU nodes.</p>
+        <span class="cap-index">01 / TRADING &amp; DATA</span>
+        <h2>Hummingbot &amp; OpenBB</h2>
+        <p>Programmatic market data, financial analytics, and algorithmic execution backed by live homelab containers.</p>
       </article>
       <article class="card cap-card">
-        <span class="cap-index">02 / GENERATION</span>
-        <h2>Media pipelines</h2>
-        <p>Queued ComfyUI and media generation workflows exposed over clean, predictable HTTP APIs.</p>
+        <span class="cap-index">02 / SELF-HOSTED APPS</span>
+        <h2>Twenty, AirTrail &amp; more</h2>
+        <p>Direct API access to self-hosted open-source tools—CRMs, trackers, and vertical apps—without managing the stack.</p>
       </article>
       <article class="card cap-card">
-        <span class="cap-index">03 / CONTAINERS</span>
-        <h2>Scoped key trading</h2>
-        <p>Bearer keys with per-key rate limits and metered access to self-hosted container services.</p>
+        <span class="cap-index">03 / UNIFIED KEYS</span>
+        <h2>Scoped API gateway</h2>
+        <p>One bearer key with per-container permissions, rate limits, and metered access across hosted services.</p>
       </article>
     </section>
 
     <section class="preview" aria-label="API preview">
       <div class="card preview-card">
         <div class="preview-head">
-          <span class="preview-label">Preview</span>
+          <div class="preview-head-left">
+            <span class="preview-label">Preview</span>
+            <div class="preview-routes" aria-label="Example API routes">
+              <span class="route-tag">/v1/hummingbot</span>
+              <span class="route-tag">/v1/openbb</span>
+              <span class="route-tag">/v1/twenty</span>
+              <span class="route-tag">/v1/airtrail</span>
+            </div>
+          </div>
           <button id="copy-curl-btn" class="btn-ghost" type="button" data-copy-target="curl-snippet">Copy</button>
         </div>
-        <pre class="code-box"><code id="curl-snippet">curl https://api.necrometer.dev/v1/chat/completions \
-  -H "Authorization: Bearer ncm_live_..." \
-  -H "Content-Type: application/json" \
-  -d '{
-    "model": "qwen2.5-coder",
-    "messages": [{"role": "user", "content": "ping"}]
-  }'</code></pre>
+        <pre class="code-box"><code id="curl-snippet">curl "https://api.necrometer.dev/v1/openbb/equity/quote?symbol=NVDA" \
+  -H "Authorization: Bearer ncm_live_..."</code></pre>
       </div>
     </section>
   </main>
