@@ -63,14 +63,14 @@ const API_EXAMPLES = {
       );
     }
     try {
-      localStorage.setItem("ncm-theme", theme);
+      localStorage.setItem("ncm-theme-v2", theme);
     } catch {
       // ignore storage errors
     }
   }
 
   if (themeToggle) {
-    const initial = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+    const initial = document.documentElement.dataset.theme === "light" ? "light" : "dark";
     themeToggle.setAttribute(
       "aria-label",
       initial === "dark" ? "Switch to light mode" : "Switch to dark mode"
