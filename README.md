@@ -1,6 +1,6 @@
 # necrometer.dev
 
-Landing page for **necrometer.dev** — an API trading platform for self-hosted open-source homelab containers (`Hummingbot`, `OpenBB`, `Twenty`, `AirTrail`, and custom containers) in Private Beta.
+Landing page for **necrometer.dev** — an API trading platform running permissively licensed (**Apache-2.0 / MIT**) financial knowledge, quant research, and BYOK stock-trading container APIs for AI agents (**SEC EDGAR + Docling**, **Graphiti + Qdrant**, **OpenBB**, **QuestDB**, **LEAN & Qlib**, and **Alpaca MCP & Hummingbot**) in Private Beta.
 
 ## Architecture
 

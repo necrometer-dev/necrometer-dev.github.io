@@ -4,29 +4,42 @@
 const WAITLIST_ENDPOINT = "";
 
 const API_EXAMPLES = {
+  edgar: {
+    method: "GET",
+    route: "/v1/edgar/filings?ticker=NVDA&form=10-K&limit=3",
+    curl: `curl "https://api.necrometer.dev/v1/edgar/filings?ticker=NVDA&form=10-K&limit=3" \\
+  -H "Authorization: Bearer ncm_live_..."`,
+  },
+  knowledge: {
+    method: "POST",
+    route: "/v1/knowledge/query",
+    curl: `curl -X POST "https://api.necrometer.dev/v1/knowledge/query" \\
+  -H "Authorization: Bearer ncm_live_..." \\
+  -H "Content-Type: application/json" \\
+  -d '{
+    "ticker": "NVDA",
+    "query": "Data center guidance changes over the last two quarters"
+  }'`,
+  },
   openbb: {
     method: "GET",
     route: "/v1/openbb/equity/quote?symbol=NVDA",
     curl: `curl "https://api.necrometer.dev/v1/openbb/equity/quote?symbol=NVDA" \\
   -H "Authorization: Bearer ncm_live_..."`,
   },
-  hummingbot: {
-    method: "GET",
-    route: "/v1/hummingbot/bots/status",
-    curl: `curl "https://api.necrometer.dev/v1/hummingbot/bots/status" \\
-  -H "Authorization: Bearer ncm_live_..."`,
-  },
-  twenty: {
-    method: "GET",
-    route: "/v1/twenty/objects/companies?limit=10",
-    curl: `curl "https://api.necrometer.dev/v1/twenty/objects/companies?limit=10" \\
-  -H "Authorization: Bearer ncm_live_..."`,
-  },
-  airtrail: {
-    method: "GET",
-    route: "/v1/airtrail/flights?limit=5",
-    curl: `curl "https://api.necrometer.dev/v1/airtrail/flights?limit=5" \\
-  -H "Authorization: Bearer ncm_live_..."`,
+  trade: {
+    method: "POST",
+    route: "/v1/trade/orders",
+    curl: `curl -X POST "https://api.necrometer.dev/v1/trade/orders" \\
+  -H "Authorization: Bearer ncm_live_..." \\
+  -H "X-Broker-Key: alpaca_byok_..." \\
+  -H "Content-Type: application/json" \\
+  -d '{
+    "symbol": "NVDA",
+    "qty": 1,
+    "side": "buy",
+    "type": "limit"
+  }'`,
   },
 };
 
@@ -92,7 +105,11 @@ const API_EXAMPLES = {
       tab.setAttribute("aria-selected", String(isMatch));
     });
 
-    if (previewMethod) previewMethod.textContent = example.method;
+    if (previewMethod) {
+      previewMethod.textContent = example.method;
+      previewMethod.classList.toggle("ant-tag-green", example.method === "GET");
+      previewMethod.classList.toggle("ant-tag-purple", example.method !== "GET");
+    }
     if (previewRoute) previewRoute.textContent = example.route;
     if (curlSnippet) curlSnippet.textContent = example.curl;
   }

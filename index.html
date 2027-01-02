@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>necrometer.dev — Self-Hosted Container API Platform</title>
-  <meta name="description" content="An API trading platform for open-source containers running on bare-metal homelab infrastructure — Hummingbot, OpenBB, Twenty, AirTrail, and custom services.">
+  <meta name="description" content="Permissively licensed (Apache-2.0 / MIT) financial knowledge, quant research, and BYOK stock-trading container APIs for AI agents on bare-metal homelab infrastructure.">
   <meta property="og:title" content="necrometer.dev — Self-Hosted Container API Platform">
-  <meta property="og:description" content="Self-hosted containers, powered by one API. Scoped bearer keys for Hummingbot, OpenBB, Twenty, AirTrail, and custom homelab workloads.">
+  <meta property="og:description" content="Knowledge &amp; trading containers, powered by one API. Apache-2.0 / MIT endpoints for SEC EDGAR, Graphiti, Qdrant, OpenBB, QuestDB, LEAN, Qlib, Alpaca MCP, and Hummingbot.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://necrometer.dev/">
   <meta name="theme-color" content="#0d0d12">
-  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
   <script>
     try {
       const saved = localStorage.getItem("ncm-theme-v2");
       if (saved === "dark" || saved === "light") document.documentElement.dataset.theme = saved;
     } catch {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="app.js?v=3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="app.js?v=4" defer></script>
 </head>
 <body>
   <header class="navbar">
@@ -79,16 +79,16 @@
           <span class="dot dot-green dot-pulse" aria-hidden="true"></span>
           <span>Private Beta</span>
           <span class="hero-pill-sep" aria-hidden="true">·</span>
-          <span>Bare-Metal Homelab Container APIs</span>
+          <span>Apache-2.0 &amp; MIT Container APIs</span>
         </div>
 
         <h1 id="hero-title">
-          Self-hosted containers,<br>
+          Knowledge &amp; trading containers,<br>
           <span class="hero-accent">powered by one API.</span>
         </h1>
 
         <p class="hero-subtitle">
-          An API trading platform for open-source containers running on bare-metal homelab infrastructure — Hummingbot, OpenBB, Twenty, AirTrail, and custom services.
+          An API trading platform running permissively licensed financial knowledge, quant research, and BYOK execution containers for AI agents on bare-metal homelab infrastructure.
         </p>
 
         <div class="hero-actions">
@@ -97,10 +97,12 @@
         </div>
 
         <div class="status-chips" aria-label="Featured hosted containers">
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-blue" aria-hidden="true"></span>Hummingbot</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-purple" aria-hidden="true"></span>OpenBB</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-cyan" aria-hidden="true"></span>Twenty</span>
-          <span class="ant-tag ant-tag-chip"><span class="dot dot-green" aria-hidden="true"></span>AirTrail</span>
+          <span class="ant-tag ant-tag-chip"><span class="dot dot-green" aria-hidden="true"></span>SEC EDGAR</span>
+          <span class="ant-tag ant-tag-chip"><span class="dot dot-purple" aria-hidden="true"></span>Graphiti</span>
+          <span class="ant-tag ant-tag-chip"><span class="dot dot-blue" aria-hidden="true"></span>OpenBB</span>
+          <span class="ant-tag ant-tag-chip"><span class="dot dot-cyan" aria-hidden="true"></span>QuestDB</span>
+          <span class="ant-tag ant-tag-chip"><span class="dot dot-purple" aria-hidden="true"></span>LEAN &amp; Qlib</span>
+          <span class="ant-tag ant-tag-chip"><span class="dot dot-green" aria-hidden="true"></span>Alpaca &amp; Hummingbot</span>
         </div>
       </div>
     </section>
@@ -110,67 +112,122 @@
         <div class="section-header">
           <h2 id="containers-title">Hosted containers</h2>
           <p class="section-subtitle">
-            Direct programmatic access to open-source stacks hosted on dedicated homelab hardware, unified behind scoped bearer keys.
+            100% Apache-2.0 and MIT financial knowledge, market analytics, quant research, and BYOK execution containers behind scoped bearer keys.
           </p>
         </div>
 
         <div class="catalog-grid">
           <article class="ant-card catalog-card">
             <div class="catalog-top">
-              <div class="icon-tile tile-blue" aria-hidden="true">
+              <div class="icon-tile tile-green" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-                  <polyline points="16 7 22 7 22 13"/>
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="8" y1="13" x2="16" y2="13"/>
+                  <line x1="8" y1="17" x2="14" y2="17"/>
                 </svg>
               </div>
-              <span class="ant-tag ant-tag-blue mono">/v1/hummingbot</span>
+              <div class="catalog-badges">
+                <span class="ant-tag ant-tag-green mono">/v1/edgar</span>
+                <span class="ant-tag license-tag mono">MIT</span>
+              </div>
             </div>
-            <h3>Hummingbot</h3>
-            <p>Algorithmic trading bots, strategy telemetry, and exchange execution backed by live homelab containers.</p>
+            <h3>SEC EDGAR + Docling</h3>
+            <p>Public-domain 10-K, 10-Q, 8-K, Form 4 insider trades, 13F holdings, and XBRL financials parsed into agent-ready JSON and Markdown.</p>
           </article>
 
           <article class="ant-card catalog-card">
             <div class="catalog-top">
               <div class="icon-tile tile-purple" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="18" cy="5" r="3"/>
+                  <circle cx="6" cy="12" r="3"/>
+                  <circle cx="18" cy="19" r="3"/>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                </svg>
+              </div>
+              <div class="catalog-badges">
+                <span class="ant-tag ant-tag-purple mono">/v1/knowledge</span>
+                <span class="ant-tag license-tag mono">Apache-2.0</span>
+              </div>
+            </div>
+            <h3>Graphiti + Qdrant</h3>
+            <p>Temporal knowledge graph and multi-tenant vector search tracking earnings revisions, guidance shifts, and macro events over time.</p>
+          </article>
+
+          <article class="ant-card catalog-card">
+            <div class="catalog-top">
+              <div class="icon-tile tile-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <line x1="18" y1="20" x2="18" y2="10"/>
                   <line x1="12" y1="20" x2="12" y2="4"/>
                   <line x1="6" y1="20" x2="6" y2="14"/>
                 </svg>
               </div>
-              <span class="ant-tag ant-tag-purple mono">/v1/openbb</span>
+              <div class="catalog-badges">
+                <span class="ant-tag ant-tag-blue mono">/v1/openbb</span>
+                <span class="ant-tag license-tag mono">Apache-2.0</span>
+              </div>
             </div>
             <h3>OpenBB</h3>
-            <p>Programmatic equity quotes, market data, and financial analytics endpoints available on tap over HTTP.</p>
+            <p>Unified equity research, fundamentals, and market analytics endpoints for AI agents and quant pipelines.</p>
           </article>
 
           <article class="ant-card catalog-card">
             <div class="catalog-top">
               <div class="icon-tile tile-cyan" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                  <circle cx="9" cy="7" r="4"/>
-                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
                 </svg>
               </div>
-              <span class="ant-tag ant-tag-cyan mono">/v1/twenty</span>
+              <div class="catalog-badges">
+                <span class="ant-tag ant-tag-cyan mono">/v1/timeseries</span>
+                <span class="ant-tag license-tag mono">Apache-2.0</span>
+              </div>
             </div>
-            <h3>Twenty</h3>
-            <p>Open-source CRM records, objects, and workflow APIs without deploying or maintaining your own stack.</p>
+            <h3>QuestDB</h3>
+            <p>High-speed time-series SQL engine built for OHLCV bars, tick storage, and fast rolling technical queries.</p>
+          </article>
+
+          <article class="ant-card catalog-card">
+            <div class="catalog-top">
+              <div class="icon-tile tile-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <rect x="9" y="9" width="6" height="6"/>
+                  <line x1="9" y1="1" x2="9" y2="4"/>
+                  <line x1="15" y1="1" x2="15" y2="4"/>
+                  <line x1="9" y1="20" x2="9" y2="23"/>
+                  <line x1="15" y1="20" x2="15" y2="23"/>
+                </svg>
+              </div>
+              <div class="catalog-badges">
+                <span class="ant-tag ant-tag-purple mono">/v1/quant</span>
+                <span class="ant-tag license-tag mono">Apache-2.0 · MIT</span>
+              </div>
+            </div>
+            <h3>LEAN &amp; Qlib</h3>
+            <p>Institutional-grade equities backtesting, alpha factor research, and ML portfolio simulation containers.</p>
           </article>
 
           <article class="ant-card catalog-card">
             <div class="catalog-top">
               <div class="icon-tile tile-green" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>
+                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+                  <polyline points="16 7 22 7 22 13"/>
                 </svg>
               </div>
-              <span class="ant-tag ant-tag-green mono">/v1/airtrail</span>
+              <div class="catalog-badges">
+                <span class="ant-tag ant-tag-green mono">/v1/trade</span>
+                <span class="ant-tag license-tag mono">MIT · Apache-2.0</span>
+              </div>
             </div>
-            <h3>AirTrail</h3>
-            <p>Self-hosted flight and travel telemetry APIs exposed behind unified key management and rate limits.</p>
+            <h3>Alpaca MCP &amp; Hummingbot</h3>
+            <p>BYOK (Bring Your Own Key) stock, options, and exchange execution — your broker keys, our homelab runtime.</p>
           </article>
         </div>
       </div>
@@ -187,21 +244,21 @@
 
         <div class="ant-card preview-card">
           <div class="tabs-bar" role="tablist" aria-label="Container API examples">
-            <button class="ant-tab is-active" role="tab" type="button" aria-selected="true" data-service="openbb">OpenBB</button>
-            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="hummingbot">Hummingbot</button>
-            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="twenty">Twenty</button>
-            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="airtrail">AirTrail</button>
+            <button class="ant-tab is-active" role="tab" type="button" aria-selected="true" data-service="edgar">SEC EDGAR</button>
+            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="knowledge">Knowledge Graph</button>
+            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="openbb">OpenBB</button>
+            <button class="ant-tab" role="tab" type="button" aria-selected="false" data-service="trade">BYOK Trade</button>
           </div>
 
           <div class="preview-meta">
             <div class="preview-endpoint">
               <span class="ant-tag ant-tag-green mono" id="preview-method">GET</span>
-              <span class="mono preview-route" id="preview-route">/v1/openbb/equity/quote?symbol=NVDA</span>
+              <span class="mono preview-route" id="preview-route">/v1/edgar/filings?ticker=NVDA&amp;form=10-K&amp;limit=3</span>
             </div>
             <button id="copy-curl-btn" class="ant-btn ant-btn-default ant-btn-sm" type="button" data-copy-target="curl-snippet">Copy</button>
           </div>
 
-          <pre class="code-box"><code id="curl-snippet">curl "https://api.necrometer.dev/v1/openbb/equity/quote?symbol=NVDA" \
+          <pre class="code-box"><code id="curl-snippet">curl "https://api.necrometer.dev/v1/edgar/filings?ticker=NVDA&amp;form=10-K&amp;limit=3" \
   -H "Authorization: Bearer ncm_live_..."</code></pre>
         </div>
 
@@ -264,31 +321,31 @@
                 </legend>
                 <div class="pill-group">
                   <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="trading" checked>
+                    <input type="checkbox" name="workloads" value="knowledge" checked>
                     <span class="pill-body">
-                      <span class="pill-title">Trading &amp; Bots</span>
-                      <span class="pill-meta">hummingbot · execution</span>
+                      <span class="pill-title">Knowledge &amp; Filings</span>
+                      <span class="pill-meta">edgar · graphiti · qdrant</span>
                     </span>
                   </label>
                   <label class="pill-option">
                     <input type="checkbox" name="workloads" value="markets" checked>
                     <span class="pill-body">
-                      <span class="pill-title">Market Data</span>
-                      <span class="pill-meta">openbb · analytics</span>
+                      <span class="pill-title">Market &amp; Time-Series</span>
+                      <span class="pill-meta">openbb · questdb</span>
                     </span>
                   </label>
                   <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="apps">
+                    <input type="checkbox" name="workloads" value="quant">
                     <span class="pill-body">
-                      <span class="pill-title">Self-Hosted Apps</span>
-                      <span class="pill-meta">twenty · airtrail</span>
+                      <span class="pill-title">Quant &amp; Backtesting</span>
+                      <span class="pill-meta">lean · qlib · fingpt</span>
                     </span>
                   </label>
                   <label class="pill-option">
-                    <input type="checkbox" name="workloads" value="custom">
+                    <input type="checkbox" name="workloads" value="execution">
                     <span class="pill-body">
-                      <span class="pill-title">Custom Containers</span>
-                      <span class="pill-meta">ai · bring your own</span>
+                      <span class="pill-title">BYOK Execution</span>
+                      <span class="pill-meta">alpaca mcp · hummingbot</span>
                     </span>
                   </label>
                 </div>
@@ -338,10 +395,10 @@
         </div>
         <div class="footer-col">
           <h4>Containers</h4>
-          <a href="#api-preview" data-jump-service="hummingbot">Hummingbot</a>
+          <a href="#api-preview" data-jump-service="edgar">SEC EDGAR + Docling</a>
+          <a href="#api-preview" data-jump-service="knowledge">Graphiti + Qdrant</a>
           <a href="#api-preview" data-jump-service="openbb">OpenBB</a>
-          <a href="#api-preview" data-jump-service="twenty">Twenty</a>
-          <a href="#api-preview" data-jump-service="airtrail">AirTrail</a>
+          <a href="#api-preview" data-jump-service="trade">Alpaca MCP &amp; Hummingbot</a>
         </div>
         <div class="footer-col">
           <h4>Organization</h4>
